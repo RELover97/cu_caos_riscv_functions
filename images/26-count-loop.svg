@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">04 / COUNT_DIGITS</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">count_digits: один проход цикла</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Для файла A7 последовательно проверяем 65, 55 и EOF.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">26</text>
+<text x="52" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Проверки на ассемблере</text>
+<rect x="52" y="240" width="566" height="39" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="266" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">call fgetc</text>
+<rect x="52" y="283" width="566" height="39" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="309" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">beq a0, t0, .Lprint  # EOF</text>
+<rect x="52" y="326" width="566" height="39" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="352" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">blt a0, t0, .Lread   # &lt;48</text>
+<rect x="52" y="369" width="566" height="39" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="395" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">blt t0, a0, .Lread   # &gt;57</text>
+<rect x="52" y="412" width="566" height="39" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="438" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">addi s3, s3, 1</text>
+<text x="681" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Трассировка</text>
+<rect x="681" y="240" width="236" height="42" rx="5" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="799.0" y="264" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">A → 65</text>
+<path d="M925 261 L971 261" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="980" y="240" width="248" height="42" rx="5" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1104.0" y="264" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">s3 = 0</text>
+<rect x="681" y="340" width="236" height="42" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="799.0" y="364" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">7 → 55</text>
+<path d="M925 361 L971 361" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="980" y="340" width="248" height="42" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1104.0" y="364" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">s3 = 1</text>
+<rect x="681" y="440" width="236" height="42" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="799.0" y="464" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">EOF → −1</text>
+<path d="M925 461 L971 461" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="980" y="440" width="248" height="42" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1104.0" y="464" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">печать</text>
+<text x="52" y="508" font-family="DejaVu Sans" font-size="23" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Перед beq/blt загружаем t0: −1, 48, 57</text>
+<text x="52" y="539" font-family="DejaVu Sans" font-size="23" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">соответственно.</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Обе границы ASCII включены. j .Lread начинает следующую итерацию.</text>
+</svg>

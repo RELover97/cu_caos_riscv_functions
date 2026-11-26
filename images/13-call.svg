@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">02 / ВЫЗОВ</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">call label — что делает сборка?</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">GNU assembler создаёт пару инструкций; линкер уточняет адрес цели.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">13</text>
+<text x="52" y="212" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Исходник .S</text>
+<rect x="52" y="233" width="290" height="343" rx="10" fill="#F6F8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="390" y="212" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Объектный ELF .o</text>
+<rect x="390" y="233" width="405" height="343" rx="10" fill="#F6F8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="843" y="212" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Исполняемый ELF</text>
+<rect x="843" y="233" width="385" height="343" rx="10" fill="#F6F8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<rect x="67" y="307" width="260" height="69" rx="8" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="197.0" y="350" font-family="DejaVu Sans Mono" font-size="26" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">call target</text>
+<text x="72" y="425" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Одна запись в</text>
+<text x="72" y="457" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">исходнике</text>
+<path d="M350 341 L382 341" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M803 341 L835 341" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="405" y="271" width="375" height="58" rx="6" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="419" y="309" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">auipc ra, 0</text>
+<rect x="405" y="338" width="375" height="58" rx="6" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="419" y="376" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">jalr ra, 0(ra)</text>
+<rect x="405" y="418" width="375" height="92" rx="8" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="419" y="451" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#8A5A13" text-anchor="start" xml:space="preserve">R_RISCV_CALL_PLT</text>
+<text x="419" y="484" font-family="DejaVu Sans" font-size="22" font-weight="700" fill="#8A5A13" text-anchor="start" xml:space="preserve">релокация к target</text>
+<rect x="858" y="271" width="355" height="58" rx="6" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="871" y="308" font-family="DejaVu Sans Mono" font-size="24" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">auipc ra, 2</text>
+<rect x="858" y="338" width="355" height="58" rx="6" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="871" y="375" font-family="DejaVu Sans Mono" font-size="24" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">jalr ra, 0(ra)</text>
+<text x="858" y="437" font-family="DejaVu Sans" font-size="23" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Пример: target = 0x3000,</text>
+<text x="858" y="468" font-family="DejaVu Sans" font-size="23" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">auipc = 0x1000.</text>
+<text x="858" y="531" font-family="DejaVu Sans" font-size="19" font-weight="700" fill="#14776B" text-anchor="start" xml:space="preserve">Возможна оптимизация до jal.</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Релокация — указание линкеру, а не инструкция процессора.</text>
+</svg>

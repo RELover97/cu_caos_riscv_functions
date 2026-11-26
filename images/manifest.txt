@@ -1,0 +1,69 @@
+01-host-target.svg	Кросс-компиляция: две архитектуры	01 / инструменты
+02-build.svg	От исходников к программе	01 / инструменты
+03-elf.svg	ELF — контейнер кода и данных	01 / инструменты
+03a-elf-c.svg	От C-кода к секциям ELF	01 / инструменты
+03b-elf-object.svg	Внутри elf_layout.o: карта байтов	01 / инструменты
+03b1-elf-text.svg	В .text лежат байты инструкций	01 / инструменты
+03c-elf-symbols.svg	Таблица символов — карта к объектам	01 / инструменты
+03c1-elf-offsets.svg	Как найти seed внутри файла?	01 / инструменты
+03d-elf-load.svg	Из ELF в виртуальную память	01 / инструменты
+03e-elf-zero.svg	Почему .bss не занимает байты в ELF?	01 / инструменты
+03f-elf-gdb.svg	Что меняется при выполнении main?	01 / инструменты
+04-qemu.svg	Зачем нужен QEMU?	01 / инструменты
+05-tools.svg	Какие инструменты и когда?	01 / инструменты
+06-leaf-contract.svg	Первая функция: сложить два числа	02 / вызов
+06a-leaf-memory-map.svg	leaf_main.c + leaf.S в памяти	02 / вызов
+07-leaf-file.svg	Как устроен leaf.S	02 / вызов
+08-leaf-body.svg	Тело leaf.S	02 / вызов
+09-link-symbol.svg	Как C находит add_two?	02 / вызов
+09a-crt.svg	CRT: кто вызывает main?	02 / вызов
+09b-type.svg	Нужна ли .type add_two,@function?	02 / вызов
+10-jal.svg	jal rd, label — прямой вызов	02 / вызов
+11-jalr.svg	jalr rd, imm(rs) — косвенный вызов	02 / вызов
+12-ret.svg	ret — вернуться по адресу из ra	02 / вызов
+13-call.svg	call label — что делает сборка?	02 / вызов
+13a-call-execution.svg	call: выполнение auipc + jalr	02 / вызов
+14-memory.svg	Где находится стек?	03 / стек и ABI
+15-ra-lost.svg	Почему одного ra недостаточно?	03 / стек и ABI
+16-abi.svg	Какие регистры переживают вызов?	03 / стек и ABI
+17-stack-reserve.svg	Шаг 1. Выделить место на стеке	03 / стек и ABI
+18-stack-save.svg	Шаг 2. Сохранить регистры	03 / стек и ABI
+19-stack-nested.svg	Шаг 3. Вызвать twice	03 / стек и ABI
+20-stack-restore.svg	Шаг 4. Восстановить и освободить	03 / стек и ABI
+21-count-c.svg	Задача 1. Сначала алгоритм на C	04 / count_digits
+22-count-start.svg	Как управление доходит до count_digits?	04 / count_digits
+22a-count-memory.svg	Задача 1: код, данные и стек	04 / count_digits
+23-count-liveness.svg	Что надо сохранить между вызовами?	04 / count_digits
+24-count-reserve.svg	count_digits: выделить 32 байта	04 / count_digits
+25-count-save.svg	count_digits: заполнить кадр	04 / count_digits
+26-count-loop.svg	count_digits: один проход цикла	04 / count_digits
+27-count-print.svg	count_digits: подготовить fprintf	04 / count_digits
+28-count-return.svg	count_digits: эпилог	04 / count_digits
+28a-count-free.svg	count_digits: освободить кадр	04 / count_digits
+29-elf-sections.svg	Секции задачи 1: что где лежит?	04 / count_digits
+30-work-c.svg	Задача 2. Сначала C	05 / work
+31-work-reserve.svg	work: выделение кадра	05 / work
+32-work-save.svg	work: пролог и новый fp	05 / work
+33-work-addresses.svg	work: передаём адреса в scanf	05 / work
+34-work-scanf.svg	work: что изменила scanf?	05 / work
+35-work-sub.svg	work: загрузить значения, вычислить	05 / work
+36-work-free.svg	work: вернуть стек вызывающему	05 / work
+37-fp.svg	Зачем нужен frame pointer?	06 / frame pointer
+38-fib-tree.svg	Задача 3. Рекурсия на примере fib(3)	07 / fib
+39-fib-plan.svg	Зачем сохранять n и left?	07 / fib
+40-fib-1.svg	fib(3) · 1/9. Создать первый кадр	07 / fib
+41-fib-2.svg	fib(3) · 2/9. Войти в fib(2)	07 / fib
+42-fib-3.svg	fib(3) · 3/9. База fib(1)	07 / fib
+43-fib-4.svg	fib(3) · 4/9. Запомнить F(1)	07 / fib
+44-fib-5.svg	fib(3) · 5/9. База fib(0)	07 / fib
+45-fib-6.svg	fib(3) · 6/9. Вернуться из fib(2)	07 / fib
+46-fib-7.svg	fib(3) · 7/9. Запомнить F(2)	07 / fib
+47-fib-8.svg	fib(3) · 8/9. Второй результат	07 / fib
+48-fib-9.svg	fib(3) · 9/9. Вернуться в main	07 / fib
+49-gdb-connect.svg	GDB + QEMU: два терминала	08 / отладка
+50-gdb-inspect.svg	GDB: от схемы к реальной памяти	08 / отладка
+51-static-dynamic.svg	Статическая и динамическая сборка	дополнительные опыты
+52-dataptr.svg	C и asm: общий объект данных	дополнительные опыты
+53-bss.svg	Чем .bss отличается от .data?	дополнительные опыты
+54-mixed.svg	48 байт: объекты разного размера	дополнительные опыты
+55-fp-chain.svg	Цепочка frame pointer	дополнительные опыты

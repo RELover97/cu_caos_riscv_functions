@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">04 / COUNT_DIGITS</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">Секции задачи 1: что где лежит?</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Объектный ELF содержит и данные, и служебные записи для линкера.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">29</text>
+<text x="52" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">count_digits.o</text>
+<text x="724" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">В памяти процесса</text>
+<rect x="52" y="244" width="530" height="65" rx="9" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="317.0" y="276" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">.text</text>
+<path d="M596 276 L710 276" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="724" y="244" width="504" height="65" rx="9" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="976.0" y="276" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">код · RX</text>
+<rect x="52" y="334" width="530" height="65" rx="9" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="317.0" y="366" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">.rodata</text>
+<path d="M596 366 L710 366" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="724" y="334" width="504" height="65" rx="9" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="976.0" y="366" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">формат · R</text>
+<rect x="52" y="424" width="530" height="65" rx="9" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="317.0" y="456" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">.symtab / .rela.text</text>
+<text x="653.0" y="462" font-family="DejaVu Sans" font-size="30" font-weight="700" fill="#526477" text-anchor="middle" xml:space="preserve">×</text>
+<rect x="724" y="424" width="504" height="65" rx="9" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="976.0" y="456" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">не нужны загрузчику</text>
+<rect x="724" y="525" width="504" height="42" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="976.0" y="548" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">stack · создаётся при запуске</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">readelf -SW: секции. readelf -lW: сегменты загрузки.</text>
+</svg>

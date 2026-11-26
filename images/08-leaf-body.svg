@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">02 / ВЫЗОВ</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">Тело leaf.S</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Две инструкции — результат и возврат.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">08</text>
+<rect x="52" y="245" width="505" height="55" rx="6" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="64" y="278" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x1020</text>
+<text x="191" y="280" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">add a0, a0, a1</text>
+<rect x="52" y="340" width="505" height="55" rx="6" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="64" y="373" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x1024</text>
+<text x="191" y="375" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">ret</text>
+<path d="M300 306 L300 333" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<text x="666" y="210" font-family="DejaVu Sans" font-size="22" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Регистр</text>
+<text x="888.0" y="210" font-family="DejaVu Sans" font-size="22" font-weight="700" fill="#1D5A97" text-anchor="middle" xml:space="preserve">До</text>
+<text x="1122.0" y="210" font-family="DejaVu Sans" font-size="22" font-weight="700" fill="#14776B" text-anchor="middle" xml:space="preserve">После</text>
+<rect x="666" y="234" width="132" height="54" rx="6" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="679" y="269" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">a0</text>
+<rect x="806" y="234" width="164" height="54" rx="6" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="888.0" y="268" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">19</text>
+<path d="M976 261 L1010 261" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="1018" y="234" width="210" height="54" rx="6" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1123.0" y="268" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">42</text>
+<rect x="666" y="300" width="132" height="54" rx="6" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="679" y="335" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">a1</text>
+<rect x="806" y="300" width="164" height="54" rx="6" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="888.0" y="334" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">23</text>
+<path d="M976 327 L1010 327" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="1018" y="300" width="210" height="54" rx="6" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1123.0" y="334" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">23</text>
+<rect x="666" y="366" width="132" height="54" rx="6" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="679" y="401" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">sp</text>
+<rect x="806" y="366" width="164" height="54" rx="6" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="888.0" y="400" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">0x8000</text>
+<path d="M976 393 L1010 393" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="1018" y="366" width="210" height="54" rx="6" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1123.0" y="400" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">0x8000</text>
+<text x="52" y="479" font-family="DejaVu Sans Mono" font-size="26" font-weight="400" fill="#1D5A97" text-anchor="start" xml:space="preserve">ret = jalr zero, 0(ra)</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Листовая функция не создаёт стековый кадр в этом примере.</text>
+</svg>

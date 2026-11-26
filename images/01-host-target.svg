@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">01 / ИНСТРУМЕНТЫ</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">Кросс-компиляция: две архитектуры</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Инструмент и получившаяся программа работают с разными ISA.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">01</text>
+<rect x="52" y="258" width="357" height="148" rx="9" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="230.5" y="290" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">Debian AArch64</text>
+<text x="230.5" y="323" font-family="DejaVu Sans" font-size="20" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">Хост: здесь запущен GCC</text>
+<path d="M416 332 L454 332" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="461" y="258" width="357" height="148" rx="9" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="639.5" y="290" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">cross-GCC</text>
+<text x="639.5" y="323" font-family="DejaVu Sans" font-size="20" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">riscv64-linux-gnu-gcc</text>
+<path d="M825 332 L863 332" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="870" y="258" width="357" height="148" rx="9" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1048.5" y="290" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">ELF RISC-V</text>
+<text x="1048.5" y="323" font-family="DejaVu Sans" font-size="20" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">Машинный код для RV64</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Хост исполняет компилятор; target задаёт архитектуру результата.</text>
+</svg>

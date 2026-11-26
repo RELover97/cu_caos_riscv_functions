@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">05 / WORK</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">work: загрузить значения, вычислить</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Проверка a0 == 2 уже выполнена; теперь нужны значения, а не адреса.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">35</text>
+<text x="52" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Стек после scanf</text>
+<text x="739" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Регистры</text>
+<rect x="52" y="245" width="375" height="50" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="273" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FE8</text>
+<text x="198" y="275" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">b = −6</text>
+<path d="M439 270 L483 270" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="496" y="249" width="226" height="42" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="609.0" y="272" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">ld t1, 8(sp)</text>
+<path d="M730 270 L767 270" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="780" y="249" width="448" height="42" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1004.0" y="274" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">t1 = −6</text>
+<rect x="52" y="345" width="375" height="50" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="373" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FE0</text>
+<text x="198" y="375" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">a = 19</text>
+<path d="M439 370 L483 370" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="496" y="349" width="226" height="42" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="609.0" y="372" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">ld t0, 0(sp)</text>
+<path d="M730 370 L767 370" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="780" y="349" width="448" height="42" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1004.0" y="374" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">t0 = 19</text>
+<path d="M1230 270 L1249 270 L1249 430 L1150 430 L1150 449" stroke="#1D5A97" stroke-width="3" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+<path d="M1004 392 L1004 445" stroke="#1D5A97" stroke-width="3" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+<rect x="773" y="455" width="455" height="79" rx="9" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1000.5" y="487" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">sub a1, t0, t1</text>
+<rect x="52" y="474" width="680" height="42" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="392.0" y="502" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">a1 = 19 − (−6) = 25</text>
+<path d="M768 495 L740 495" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">la a0, .Loutput; call printf — передаём число 25, не &amp;a или &amp;b.</text>
+</svg>

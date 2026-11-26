@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">02 / ВЫЗОВ</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">Нужна ли .type add_two,@function?</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Машинный код не меняется. Отличается тип символа.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">09b</text>
+<text x="52" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">С .type</text>
+<rect x="52" y="249" width="520" height="42" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="312.0" y="273" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">add a0, a0, a1</text>
+<rect x="52" y="300" width="520" height="42" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="312.0" y="324" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">ret</text>
+<path d="M312 354 L312 405" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="52" y="418" width="520" height="88" rx="9" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="312.0" y="450" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">FUNC</text>
+<text x="312.0" y="483" font-family="DejaVu Sans" font-size="20" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">Тип в .symtab</text>
+<text x="708" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Без .type</text>
+<rect x="708" y="249" width="520" height="42" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="968.0" y="273" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">add a0, a0, a1</text>
+<rect x="708" y="300" width="520" height="42" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="968.0" y="324" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">ret</text>
+<path d="M968 354 L968 405" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="708" y="418" width="520" height="88" rx="9" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="968.0" y="450" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">NOTYPE</text>
+<text x="968.0" y="483" font-family="DejaVu Sans" font-size="20" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">Тип в .symtab</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Для простого статического вызова .type необязательна.</text>
+</svg>

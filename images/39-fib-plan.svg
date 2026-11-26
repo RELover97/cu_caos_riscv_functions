@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">07 / FIB</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">Зачем сохранять n и left?</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Пример fib(3). Результат каждого вызова заменяет аргумент в a0.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">39</text>
+<text x="52" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Первый вызов</text>
+<text x="700" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Второй вызов</text>
+<rect x="52" y="245" width="528" height="42" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="316.0" y="271" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">a0 = 3</text>
+<rect x="52" y="319" width="528" height="42" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="316.0" y="345" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">sd a0, 8(sp)</text>
+<rect x="52" y="393" width="528" height="42" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="316.0" y="419" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">fib(2) → a0 = 1</text>
+<rect x="52" y="467" width="528" height="42" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="316.0" y="493" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">sd a0, 0(sp)</text>
+<path d="M316 293 L316 311" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M316 367 L316 385" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M316 441 L316 459" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="700" y="245" width="528" height="42" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="964.0" y="271" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">ld a0, 8(sp) → 3</text>
+<rect x="700" y="319" width="528" height="42" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="964.0" y="345" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">fib(1) → a0 = 1</text>
+<rect x="700" y="393" width="528" height="42" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="964.0" y="419" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">ld t0, 0(sp) → 1</text>
+<rect x="700" y="467" width="528" height="42" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="964.0" y="493" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">a0 = 1 + 1 = 2</text>
+<path d="M964 293 L964 311" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M964 367 L964 385" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M964 441 L964 459" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M590 486 L687 486" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Слот n хранит исходный аргумент, слот left — результат первого вызова.</text>
+</svg>

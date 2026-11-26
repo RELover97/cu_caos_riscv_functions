@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">01 / ИНСТРУМЕНТЫ</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">Внутри elf_layout.o: карта байтов</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Фрагмент реального ELF64 RISC-V (Clang). Ширина блоков условная.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">03b</text>
+<text x="52" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Смещения от начала файла →</text>
+<rect x="52" y="270" width="191" height="105" rx="0" fill="#EFF2F5" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="147.5" y="305" font-family="DejaVu Sans" font-size="22" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">ELF header</text>
+<text x="147.5" y="341" font-family="DejaVu Sans Mono" font-size="18" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">64 байта</text>
+<rect x="243" y="270" width="325" height="105" rx="0" fill="#E5E8FB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="405.5" y="305" font-family="DejaVu Sans" font-size="22" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">.text</text>
+<text x="405.5" y="341" font-family="DejaVu Sans Mono" font-size="18" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">main · 46 байт</text>
+<rect x="568" y="270" width="72" height="105" rx="0" fill="#EFF2F5" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="604.0" y="300" font-family="DejaVu Sans" font-size="17" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">pad</text>
+<text x="604.0" y="338" font-family="DejaVu Sans Mono" font-size="15" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">2 B</text>
+<rect x="640" y="270" width="183" height="105" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="731.5" y="305" font-family="DejaVu Sans" font-size="22" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">.data</text>
+<text x="731.5" y="341" font-family="DejaVu Sans Mono" font-size="18" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">seed · 4 B</text>
+<rect x="823" y="270" width="183" height="105" rx="0" fill="#FFF0D2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="914.5" y="305" font-family="DejaVu Sans" font-size="22" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">.rodata</text>
+<text x="914.5" y="341" font-family="DejaVu Sans Mono" font-size="18" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">bonus · 4 B</text>
+<rect x="1006" y="270" width="222" height="105" rx="0" fill="#EFF2F5" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1117.0" y="305" font-family="DejaVu Sans" font-size="22" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">…</text>
+<text x="1117.0" y="341" font-family="DejaVu Sans Mono" font-size="18" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">метаданные</text>
+<text x="52" y="253" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x00</text>
+<text x="243" y="253" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x40</text>
+<text x="568" y="253" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x6E</text>
+<text x="640" y="253" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x70</text>
+<text x="823" y="253" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x74</text>
+<text x="1006" y="253" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x78</text>
+<path d="M730 378 L350 429" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M910 378 L820 429" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<text x="355.0" y="455" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#1D5A97" text-anchor="middle" xml:space="preserve">seed = 19</text>
+<rect x="226" y="474" width="64" height="58" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="258.0" y="511" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">13</text>
+<text x="258.0" y="554" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x70</text>
+<rect x="290" y="474" width="64" height="58" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="322.0" y="511" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="322.0" y="554" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x71</text>
+<rect x="354" y="474" width="64" height="58" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="386.0" y="511" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="386.0" y="554" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x72</text>
+<rect x="418" y="474" width="64" height="58" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="450.0" y="511" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="450.0" y="554" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x73</text>
+<text x="830.0" y="455" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#956111" text-anchor="middle" xml:space="preserve">bonus = 23</text>
+<rect x="702" y="474" width="64" height="58" rx="0" fill="#FFF0D2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="734.0" y="511" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">17</text>
+<text x="734.0" y="554" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x74</text>
+<rect x="766" y="474" width="64" height="58" rx="0" fill="#FFF0D2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="798.0" y="511" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="798.0" y="554" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x75</text>
+<rect x="830" y="474" width="64" height="58" rx="0" fill="#FFF0D2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="862.0" y="511" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="862.0" y="554" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x76</text>
+<rect x="894" y="474" width="64" height="58" rx="0" fill="#FFF0D2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="926.0" y="511" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="926.0" y="554" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x77</text>
+<text x="52" y="593" font-family="DejaVu Sans" font-size="21" font-weight="400" fill="#14776B" text-anchor="start" xml:space="preserve">0x78: .bss имеет размер 4, но не занимает байтов файла; далее идут другие секции.</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Каждая ячейка — 1 байт. Little Endian: младший байт находится первым.</text>
+</svg>

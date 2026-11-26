@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">07 / FIB</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">fib(3) · 3/9. База fib(1)</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">fib(2) вызывает fib(1). Условие n≤1 выполняется; пролога нет.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">42</text>
+<text x="52" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#484F96" text-anchor="start" xml:space="preserve">Код · .text</text>
+<rect x="52" y="234" width="480" height="31" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="66" y="256" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">li t0, 1</text>
+<rect x="52" y="268" width="480" height="31" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="66" y="290" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">ble a0, t0, .Lbase</text>
+<rect x="52" y="302" width="480" height="31" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="66" y="324" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">.Lbase: ret</text>
+<text x="52" y="409" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Регистры после шага</text>
+<rect x="52" y="426" width="480" height="34" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="65" y="449" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">a0 = 1</text>
+<rect x="52" y="465" width="480" height="34" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="65" y="488" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">ra = R_left</text>
+<text x="594" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Стек · виртуальная память</text>
+<text x="594" y="244" font-family="DejaVu Sans" font-size="18" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">↑ большие адреса 1 ячейка = 8 байт</text>
+<text x="594" y="282" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FF8</text>
+<rect x="710" y="258" width="407" height="34" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<rect x="703" y="258" width="5" height="34" rx="0" fill="#484F96" stroke="#484F96" stroke-width="1.5"/>
+<text x="721" y="282" font-family="DejaVu Sans" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">fib(3) · saved ra = R_main</text>
+<text x="594" y="319" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FF0</text>
+<rect x="710" y="295" width="407" height="34" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<rect x="703" y="295" width="5" height="34" rx="0" fill="#484F96" stroke="#484F96" stroke-width="1.5"/>
+<text x="721" y="319" font-family="DejaVu Sans" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">fib(3) · saved fp = FP_main</text>
+<text x="594" y="356" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FE8</text>
+<rect x="710" y="332" width="407" height="34" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<rect x="703" y="332" width="5" height="34" rx="0" fill="#484F96" stroke="#484F96" stroke-width="1.5"/>
+<text x="721" y="356" font-family="DejaVu Sans" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">fib(3) · n = 3</text>
+<text x="594" y="393" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FE0</text>
+<rect x="710" y="369" width="407" height="34" rx="5" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<rect x="703" y="369" width="5" height="34" rx="0" fill="#484F96" stroke="#484F96" stroke-width="1.5"/>
+<text x="721" y="393" font-family="DejaVu Sans" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">fib(3) · left = ?</text>
+<path d="M1192 369 L1123 369" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<text x="1228" y="364" font-family="DejaVu Sans" font-size="17" font-weight="700" fill="#14776B" text-anchor="end" xml:space="preserve">fp</text>
+<text x="594" y="430" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FD8</text>
+<rect x="710" y="406" width="407" height="34" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<rect x="703" y="406" width="5" height="34" rx="0" fill="#14776B" stroke="#14776B" stroke-width="1.5"/>
+<text x="721" y="430" font-family="DejaVu Sans" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">fib(2) · saved ra = R_left</text>
+<text x="594" y="467" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FD0</text>
+<rect x="710" y="443" width="407" height="34" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<rect x="703" y="443" width="5" height="34" rx="0" fill="#14776B" stroke="#14776B" stroke-width="1.5"/>
+<text x="721" y="467" font-family="DejaVu Sans" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">fib(2) · saved fp = 0x1000</text>
+<text x="594" y="504" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FC8</text>
+<rect x="710" y="480" width="407" height="34" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<rect x="703" y="480" width="5" height="34" rx="0" fill="#14776B" stroke="#14776B" stroke-width="1.5"/>
+<text x="721" y="504" font-family="DejaVu Sans" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">fib(2) · n = 2</text>
+<text x="594" y="541" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FC0</text>
+<rect x="710" y="517" width="407" height="34" rx="5" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<rect x="703" y="517" width="5" height="34" rx="0" fill="#14776B" stroke="#14776B" stroke-width="1.5"/>
+<text x="721" y="541" font-family="DejaVu Sans" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">fib(2) · left = ?</text>
+<path d="M1192 534.0 L1123 534.0" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<text x="1228" y="536" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">sp</text>
+<text x="594" y="588" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#1D5A97" text-anchor="start" xml:space="preserve">sp = 0x0FC0     fp = 0x0FE0</text>
+</svg>

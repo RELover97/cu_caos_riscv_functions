@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">05 / WORK</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">work: что изменила scanf?</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Ввод: 19 −6. После возврата из libc в a0 находится число присваиваний: 2.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">34</text>
+<text x="52" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">До вызова</text>
+<rect x="52" y="240" width="544" height="50" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="268" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FF8</text>
+<text x="198" y="270" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">saved ra</text>
+<rect x="52" y="317" width="544" height="50" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="345" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FF0</text>
+<text x="198" y="347" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">saved s0</text>
+<rect x="52" y="394" width="544" height="50" rx="5" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="422" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FE8</text>
+<text x="198" y="424" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">b = ?</text>
+<rect x="52" y="471" width="544" height="50" rx="5" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="499" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FE0</text>
+<text x="198" y="501" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">a = ?</text>
+<text x="684" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">После вызова</text>
+<rect x="684" y="240" width="544" height="50" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="694" y="268" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FF8</text>
+<text x="830" y="270" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">saved ra</text>
+<rect x="684" y="317" width="544" height="50" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="694" y="345" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FF0</text>
+<text x="830" y="347" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">saved s0</text>
+<rect x="684" y="394" width="544" height="50" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="694" y="422" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FE8</text>
+<text x="830" y="424" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">b = −6</text>
+<rect x="684" y="471" width="544" height="50" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="694" y="499" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FE0</text>
+<text x="830" y="501" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">a = 19</text>
+<path d="M606 265 L673 265" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M606 342 L673 342" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M606 419 L673 419" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M606 496 L673 496" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="52" y="555" width="544" height="42" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="324.0" y="580" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">call scanf</text>
+<rect x="684" y="555" width="544" height="42" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="956.0" y="580" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">a0 = 2   sp = 0x0FE0</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Записаны именно две локальные переменные; сохранения не изменились.</text>
+</svg>

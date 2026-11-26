@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">06 / FRAME POINTER</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">Зачем нужен frame pointer?</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">fp = s0 остаётся опорной точкой, даже если sp временно меняется.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">37</text>
+<text x="52" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">До временного резерва</text>
+<rect x="52" y="244" width="535" height="43" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="269" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FF8</text>
+<text x="198" y="271" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">saved ra</text>
+<rect x="52" y="291" width="535" height="43" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="316" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FF0</text>
+<text x="198" y="318" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">saved fp</text>
+<rect x="52" y="338" width="535" height="43" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="363" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FE8</text>
+<text x="198" y="365" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">b</text>
+<rect x="52" y="385" width="535" height="43" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="410" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FE0</text>
+<text x="198" y="412" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">a</text>
+<text x="52" y="554" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">&amp;a = sp + 0 = fp - 32</text>
+<text x="52" y="585" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#1D5A97" text-anchor="start" xml:space="preserve">sp=0x0FE0    fp=0x1000</text>
+<text x="664" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">После addi sp, sp, -16</text>
+<rect x="664" y="244" width="535" height="43" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="674" y="269" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FF8</text>
+<text x="810" y="271" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">saved ra</text>
+<rect x="664" y="291" width="535" height="43" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="674" y="316" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FF0</text>
+<text x="810" y="318" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">saved fp</text>
+<rect x="664" y="338" width="535" height="43" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="674" y="363" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FE8</text>
+<text x="810" y="365" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">b</text>
+<rect x="664" y="385" width="535" height="43" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="674" y="410" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FE0</text>
+<text x="810" y="412" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">a</text>
+<rect x="664" y="432" width="535" height="43" rx="5" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="674" y="457" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FD8</text>
+<text x="810" y="459" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">…</text>
+<rect x="664" y="479" width="535" height="43" rx="5" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="674" y="504" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FD0</text>
+<text x="810" y="506" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">…</text>
+<text x="664" y="554" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">&amp;a = sp + 16 = fp - 32</text>
+<text x="664" y="585" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#1D5A97" text-anchor="start" xml:space="preserve">sp=0x0FD0    fp=0x1000</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">fp необязателен: при постоянном sp достаточно смещений от sp.</text>
+</svg>

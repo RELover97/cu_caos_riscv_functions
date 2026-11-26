@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">ДОПОЛНИТЕЛЬНЫЕ ОПЫТЫ</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">48 байт: объекты разного размера</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Слоты сохранений и long long по 8 байт, int по 4 байта.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">54</text>
+<text x="52" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Распределение 48 байт</text>
+<rect x="52" y="240" width="570" height="52" rx="4" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="64" y="261" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">+40</text>
+<text x="190" y="261" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">saved ra</text>
+<rect x="52" y="294" width="570" height="52" rx="4" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="64" y="315" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">+32</text>
+<text x="190" y="315" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">saved fp</text>
+<rect x="52" y="348" width="570" height="52" rx="4" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="64" y="369" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">+24</text>
+<text x="190" y="369" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">saved s1</text>
+<rect x="52" y="402" width="570" height="52" rx="4" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="64" y="423" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">+16</text>
+<text x="190" y="423" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">v1 = 100</text>
+<rect x="52" y="456" width="570" height="28" rx="4" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="64" y="477" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">+12</text>
+<text x="190" y="477" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">i1 = 1</text>
+<rect x="52" y="486" width="570" height="28" rx="4" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="64" y="507" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">+8</text>
+<text x="190" y="507" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">i2 = 2</text>
+<rect x="52" y="516" width="570" height="28" rx="4" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="64" y="537" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">+4</text>
+<text x="190" y="537" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">i3 = 3</text>
+<rect x="52" y="546" width="570" height="28" rx="4" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="64" y="567" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">+0</text>
+<text x="190" y="567" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">padding</text>
+<text x="708" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Размеры операций</text>
+<rect x="708" y="242" width="520" height="42" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="968.0" y="266" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">ld / sd : 8 байт</text>
+<rect x="708" y="306" width="520" height="42" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="968.0" y="330" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">lw / sw : 4 байта</text>
+<text x="708" y="418" font-family="DejaVu Sans" font-size="27" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">24 + 8 + 12 = 44 байта. Округляем</text>
+<text x="708" y="454" font-family="DejaVu Sans" font-size="27" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">до 48 ради выравнивания sp по 16.</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">При sp на входе 0x1000 новый sp = 0x0FD0.</text>
+</svg>

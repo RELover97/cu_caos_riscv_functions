@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">03 / СТЕК И ABI</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">Где находится стек?</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Виртуальное адресное пространство процесса Linux (условная карта).</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">14</text>
+<text x="52" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">↑ Большие адреса</text>
+<rect x="52" y="236" width="700" height="50" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="66" y="267" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">stack · RW</text>
+<rect x="339" y="240" width="400" height="42" rx="5" fill="#FFFFFF" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="539.0" y="262" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">кадр main, кадр outer</text>
+<rect x="52" y="291" width="700" height="50" rx="5" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="66" y="322" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">mmap</text>
+<rect x="339" y="295" width="400" height="42" rx="5" fill="#FFFFFF" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="539.0" y="317" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">библиотеки / файлы</text>
+<rect x="52" y="346" width="700" height="50" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="66" y="377" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">heap · RW</text>
+<rect x="339" y="350" width="400" height="42" rx="5" fill="#FFFFFF" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="539.0" y="372" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">malloc(...)</text>
+<rect x="52" y="401" width="700" height="50" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="66" y="432" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">.data / .bss</text>
+<rect x="339" y="405" width="400" height="42" rx="5" fill="#FFFFFF" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="539.0" y="427" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">глобальные данные</text>
+<rect x="52" y="456" width="700" height="50" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="66" y="487" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">.rodata</text>
+<rect x="339" y="460" width="400" height="42" rx="5" fill="#FFFFFF" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="539.0" y="482" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">строка формата</text>
+<rect x="52" y="511" width="700" height="50" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="66" y="542" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">.text · RX</text>
+<rect x="339" y="515" width="400" height="42" rx="5" fill="#FFFFFF" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="539.0" y="537" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">main, outer, twice</text>
+<path d="M790 253 L790 351" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<text x="812" y="270" font-family="DejaVu Sans" font-size="26" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Стек растёт вниз: новые</text>
+<text x="812" y="305" font-family="DejaVu Sans" font-size="26" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">кадры получают</text>
+<text x="812" y="340" font-family="DejaVu Sans" font-size="26" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">меньшие адреса.</text>
+<text x="812" y="434" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Код и стек — разные области</text>
+<text x="812" y="466" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">памяти. Адреса и размеры</text>
+<text x="812" y="498" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">зависят от загрузки.</text>
+<text x="52" y="594" font-family="DejaVu Sans" font-size="19" font-weight="700" fill="#526477" text-anchor="start" xml:space="preserve">↓ Малые адреса</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Права доступа задаются сегментами и страницами, схема не в масштабе.</text>
+</svg>

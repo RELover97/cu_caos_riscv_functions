@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">08 / ОТЛАДКА</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">GDB + QEMU: два терминала</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">QEMU исполняет гостевой код; GDB управляет выполнением через TCP.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">49</text>
+<text x="52" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Терминал 1 · QEMU</text>
+<text x="678" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Терминал 2 · GDB</text>
+<rect x="52" y="240" width="540" height="39" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="266" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">qemu-riscv64 -g 1234 build/fib 3</text>
+<rect x="678" y="240" width="550" height="39" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="688" y="266" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">gdb-multiarch build/fib</text>
+<rect x="678" y="283" width="550" height="39" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="688" y="309" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">target remote :1234</text>
+<rect x="678" y="326" width="550" height="39" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="688" y="352" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">break *fib</text>
+<rect x="678" y="369" width="550" height="39" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="688" y="395" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">continue</text>
+<rect x="52" y="438" width="540" height="100" rx="9" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="322.0" y="470" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">RISC-V ELF</text>
+<text x="322.0" y="503" font-family="DejaVu Sans" font-size="20" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">Остановлен до подключения</text>
+<path d="M604 489 L666 489" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="678" y="438" width="550" height="100" rx="9" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="953.0" y="470" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">TCP :1234</text>
+<text x="953.0" y="503" font-family="DejaVu Sans" font-size="20" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">Регистры, память, шаги</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">GCC -g: отладочные данные. QEMU -g: порт отладчика.</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">01 / ИНСТРУМЕНТЫ</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">От исходников к программе</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Две единицы трансляции становятся одним исполняемым ELF.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">02</text>
+<rect x="52" y="231" width="246" height="85" rx="9" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="175.0" y="263" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">leaf_main.c</text>
+<path d="M305 273 L351 273" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="360" y="231" width="214" height="85" rx="9" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="467.0" y="263" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">GCC → as</text>
+<path d="M581 273 L627 273" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="636" y="231" width="239" height="85" rx="9" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="755.5" y="263" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">leaf_main.o</text>
+<path d="M881 273 L916 273 L916 331 L954 331" stroke="#1D5A97" stroke-width="3" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+<rect x="52" y="347" width="246" height="85" rx="9" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="175.0" y="379" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">leaf.S</text>
+<path d="M305 389 L351 389" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="360" y="347" width="214" height="85" rx="9" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="467.0" y="379" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">as</text>
+<path d="M581 389 L627 389" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="636" y="347" width="239" height="85" rx="9" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="755.5" y="379" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">leaf.o</text>
+<path d="M881 389 L916 389 L916 331 L954 331" stroke="#1D5A97" stroke-width="3" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+<rect x="962" y="282" width="266" height="98" rx="9" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1095.0" y="314" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">ld → leaf</text>
+<text x="1095.0" y="347" font-family="DejaVu Sans" font-size="20" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">ELF</text>
+<rect x="636" y="484" width="239" height="42" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="755.5" y="508" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">CRT + libc</text>
+<path d="M882 505 L928 505 L928 360 L954 360" stroke="#1D5A97" stroke-width="3" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">gcc -c создаёт .o; обычная линковка добавляет CRT и libc.</text>
+</svg>

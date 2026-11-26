@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">01 / ИНСТРУМЕНТЫ</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">Почему .bss не занимает байты в ELF?</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Условный RW-сегмент: 4 байта в файле, 8 байт в памяти.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">03e</text>
+<text x="52" y="218" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Файл ELF · p_offset = 0x2000</text>
+<text x="658" y="218" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Память · p_vaddr = 0x12000</text>
+<text x="52" y="274" font-family="DejaVu Sans Mono" font-size="24" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">p_filesz = 4</text>
+<text x="658" y="274" font-family="DejaVu Sans Mono" font-size="24" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">p_memsz = 8</text>
+<text x="52" y="325" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">.data / seed = 19</text>
+<text x="658" y="325" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">.data / seed = 19</text>
+<rect x="52" y="345" width="128" height="63" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="116.0" y="384" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">13</text>
+<text x="116.0" y="430" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x2000</text>
+<rect x="180" y="345" width="128" height="63" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="244.0" y="384" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="244.0" y="430" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x2001</text>
+<rect x="308" y="345" width="128" height="63" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="372.0" y="384" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="372.0" y="430" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x2002</text>
+<rect x="436" y="345" width="128" height="63" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="500.0" y="384" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="500.0" y="430" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x2003</text>
+<rect x="658" y="345" width="128" height="63" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="722.0" y="384" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">13</text>
+<text x="722.0" y="430" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x12000</text>
+<rect x="786" y="345" width="128" height="63" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="850.0" y="384" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="850.0" y="430" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x12001</text>
+<rect x="914" y="345" width="128" height="63" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="978.0" y="384" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="978.0" y="430" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x12002</text>
+<rect x="1042" y="345" width="128" height="63" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1106.0" y="384" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="1106.0" y="430" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x12003</text>
+<path d="M577 375 L646 375" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<text x="52" y="474" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#14776B" text-anchor="start" xml:space="preserve">.bss / result</text>
+<rect x="52" y="492" width="512" height="63" rx="8" fill="#FFFFFF" stroke="#14776B" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="308.0" y="532" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#14776B" text-anchor="middle" xml:space="preserve">Байтов в файле нет</text>
+<text x="658" y="474" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#14776B" text-anchor="start" xml:space="preserve">.bss / result = 0</text>
+<rect x="658" y="492" width="128" height="63" rx="0" fill="#DDF3E8" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="722.0" y="531" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="722.0" y="577" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x12004</text>
+<rect x="786" y="492" width="128" height="63" rx="0" fill="#DDF3E8" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="850.0" y="531" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="850.0" y="577" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x12005</text>
+<rect x="914" y="492" width="128" height="63" rx="0" fill="#DDF3E8" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="978.0" y="531" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="978.0" y="577" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x12006</text>
+<rect x="1042" y="492" width="128" height="63" rx="0" fill="#DDF3E8" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1106.0" y="531" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="1106.0" y="577" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x12007</text>
+<path d="M577 525 L646 525" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Загрузчик отображает 4 байта из файла и обнуляет ещё 4 байта памяти.</text>
+</svg>

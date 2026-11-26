@@ -1,0 +1,35 @@
+Verification in preparation environment (x86_64):
+- Native C references and drivers: make check-c -> OK: 30 cases.
+- All 9 GNU .S files: clang --target=riscv64-linux-gnu -march=rv64gc -mabi=lp64d -g -fno-pic -fno-pie -c -> success.
+- All 6 RARS .asm examples: clang --target=riscv64-linux-gnu -march=rv64im -mabi=lp64 -x assembler -c -> success. This is ISA syntax validation, not RARS runtime validation.
+- readelf confirmed ELF64 RISC-V, double-float ABI, external fgetc/fprintf relocations, dataptr R_RISCV_64 data1, frame CFA rules, .data/.bss difference of 1 MiB.
+- SVG rendering and all relative links in both teaching READMEs checked.
+Not available: GNU cross-GCC with Debian target libc, qemu-riscv64, RARS JAR. Runtime/link checks on target machine are still required (make check, manual GDB/RARS).
+
+Visual revision: 58 new SVGs (53 in main flow, five additional). All SVGs
+were rendered through CairoSVG at 1280x720; slide text is measured with
+Pillow and checked against assigned dimensions. Contact sheets reviewed;
+fixed center anchoring of recursion tree and marked sp/fp within stack rows.
+All Markdown local links checked; original source files retained unchanged.
+GNU assembly sources compiled to RV64GC/LP64D objects using Clang;
+make check-c: OK, 30 cases. No GNU cross GCC / QEMU / RARS runtime available
+in the preparation environment; full Linux and simulator execution unverified.
+
+ELF layout extension:
+- demos/elf_layout.c compiled with Clang for RV64GC/LP64D, -O0 -g -fno-common -msmall-data-limit=0 -fno-pic -fno-pie.
+- readelf confirmed main in .text (46 bytes), seed in .data (4 bytes, 13 00 00 00), bonus in .rodata (4 bytes, 17 00 00 00), result in .bss (4 bytes, NOBITS); section indices and file offsets are documented in elf_layout_object.txt.
+- All 67 SVGs regenerated with text bounds assertions; nine new SVGs rendered and contact sheet inspected.
+- GNU cross GCC / target glibc / QEMU / GDB unavailable in preparation environment. The executable mapping uses explicitly illustrative addresses; runtime commands are provided for Debian AArch64.
+
+Simplified source revision:
+- Original requested PNG included in both READMEs with a caption distinguishing the dynamic illustration from the actual static build, and clarifying register vs stack storage.
+- All 9 GNU .S sources assembled before/after with Clang RV64GC/LP64D. Byte comparisons of .text/.data/.rodata/.data.rel.ro and NOBITS sizes match. No .note.GNU-stack sections remain in these handwritten sources.
+- leaf symbol add_two is GLOBAL NOTYPE; fib retains function metadata and valid .eh_frame CFA rules.
+- Link-only LLD experiment with -z noexecstack produced GNU_STACK RW. All Makefile link commands include -Wl,-z,noexecstack (dry run). This is not a full libc-linked runtime test.
+- make check-c: OK, 30 cases. 67 SVGs regenerated with size checks; three changed slides rendered; local links in both READMEs verified.
+- GNU cross GCC / target glibc / QEMU / GDB unavailable; full runtime verification remains to be done on Debian AArch64.
+
+Visual revision (uniform SVG scheme): generated 69 slides with measured text bounds;
+all 69 SVGs rasterized using CairoSVG, contact sheets and detailed work/fib/leaf slides inspected.
+Both README local link sets checked (no broken paths). make check-c: OK, 30 cases.
+No code or build rule changes in this visual revision; QEMU/RARS/GDB execution not rerun.

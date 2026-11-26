@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">04 / COUNT_DIGITS</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">Что надо сохранить между вызовами?</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">fin, fout и count нужны после каждого fgetc.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">23</text>
+<text x="52" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Перед вызовами</text>
+<text x="710" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Долгоживущие значения</text>
+<rect x="52" y="243" width="500" height="42" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="302.0" y="267" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">a0 = fin</text>
+<path d="M566 264 L696 264" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="710" y="243" width="518" height="42" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="969.0" y="267" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">s1 = fin</text>
+<rect x="52" y="323" width="500" height="42" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="302.0" y="347" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">a1 = fout</text>
+<path d="M566 344 L696 344" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="710" y="323" width="518" height="42" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="969.0" y="347" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">s2 = fout</text>
+<rect x="52" y="403" width="500" height="42" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="302.0" y="427" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">0</text>
+<path d="M566 424 L696 424" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="710" y="403" width="518" height="42" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="969.0" y="427" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">s3 = count</text>
+<rect x="52" y="507" width="500" height="42" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="302.0" y="531" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">a0 = ch после fgetc</text>
+<text x="710" y="531" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#14776B" text-anchor="start" xml:space="preserve">s1–s3 остаются неизменными при</text>
+<text x="710" y="563" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#14776B" text-anchor="start" xml:space="preserve">вызове libc.</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">До изменения s1–s3 сохраняем их старые значения в кадре.</text>
+</svg>

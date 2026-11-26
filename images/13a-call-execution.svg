@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">02 / ВЫЗОВ</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">call: выполнение auipc + jalr</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Условные адреса после компоновки; без сжатия и linker relaxation.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">13a</text>
+<text x="52" y="213" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#484F96" text-anchor="start" xml:space="preserve">Виртуальная память · .text</text>
+<rect x="52" y="249" width="505" height="55" rx="6" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="64" y="282" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x1000</text>
+<text x="191" y="284" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">auipc ra, 2</text>
+<text x="192" y="242" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">шаг 1</text>
+<rect x="52" y="331" width="505" height="55" rx="6" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="64" y="364" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x1004</text>
+<text x="191" y="366" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">jalr ra, 0(ra)</text>
+<text x="192" y="324" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">шаг 2</text>
+<rect x="52" y="413" width="505" height="55" rx="6" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="64" y="446" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x1008</text>
+<text x="191" y="448" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">... продолжение</text>
+<text x="192" y="406" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">адрес возврата</text>
+<text x="304.5" y="492" font-family="DejaVu Sans" font-size="22" font-weight="700" fill="#526477" text-anchor="middle" xml:space="preserve">⋮</text>
+<rect x="52" y="536" width="505" height="55" rx="6" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="64" y="569" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x3000</text>
+<text x="191" y="571" font-family="DejaVu Sans Mono" font-size="23" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">target: ...</text>
+<text x="192" y="529" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">PC после вызова</text>
+<path d="M562 277 L582 277 L582 358 L565 358" stroke="#1D5A97" stroke-width="3" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+<path d="M562 358 L618 358 L618 563 L565 563" stroke="#1D5A97" stroke-width="3" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+<text x="666" y="213" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Как меняются регистры</text>
+<text x="666" y="273" font-family="DejaVu Sans" font-size="20" font-weight="700" fill="#526477" text-anchor="start" xml:space="preserve">До вызова</text>
+<rect x="882" y="241" width="169" height="66" rx="6" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="891" y="262" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#526477" text-anchor="start" xml:space="preserve">pc</text>
+<text x="891" y="292" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">0x1000</text>
+<rect x="1059" y="241" width="169" height="66" rx="6" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1068" y="262" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#526477" text-anchor="start" xml:space="preserve">ra</text>
+<text x="1068" y="292" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">старый</text>
+<text x="666" y="353" font-family="DejaVu Sans" font-size="20" font-weight="700" fill="#526477" text-anchor="start" xml:space="preserve">1 · после auipc</text>
+<rect x="882" y="321" width="169" height="66" rx="6" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="891" y="342" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#526477" text-anchor="start" xml:space="preserve">pc</text>
+<text x="891" y="372" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">0x1004</text>
+<rect x="1059" y="321" width="169" height="66" rx="6" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1068" y="342" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#526477" text-anchor="start" xml:space="preserve">ra</text>
+<text x="1068" y="372" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">0x3000</text>
+<text x="666" y="433" font-family="DejaVu Sans" font-size="20" font-weight="700" fill="#526477" text-anchor="start" xml:space="preserve">2 · после jalr</text>
+<rect x="882" y="401" width="169" height="66" rx="6" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="891" y="422" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#526477" text-anchor="start" xml:space="preserve">pc</text>
+<text x="891" y="452" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">0x3000</text>
+<rect x="1059" y="401" width="169" height="66" rx="6" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1068" y="422" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#526477" text-anchor="start" xml:space="preserve">ra</text>
+<text x="1068" y="452" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">0x1008</text>
+<text x="666" y="506" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">sp = 0x8000 на всех шагах</text>
+<text x="666" y="550" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">auipc: 0x1000 + (2 &lt;&lt; 12) = 0x3000</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">jalr сначала читает старое ra (цель), затем записывает возврат.</text>
+</svg>

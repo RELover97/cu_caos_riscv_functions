@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">03 / СТЕК И ABI</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">Шаг 1. Выделить место на стеке</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">outer: на входе sp = 0x1000, ra = 0x200C, s1 = 77.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">17</text>
+<text x="52" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#484F96" text-anchor="start" xml:space="preserve">Код · .text</text>
+<rect x="52" y="234" width="480" height="31" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="66" y="256" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">addi sp, sp, -16</text>
+<text x="52" y="409" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Регистры после шага</text>
+<rect x="52" y="426" width="480" height="34" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="65" y="449" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">sp = 0x0FF0</text>
+<rect x="52" y="465" width="480" height="34" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="65" y="488" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">ra = 0x200C</text>
+<rect x="52" y="504" width="480" height="34" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="65" y="527" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">s1 = 77</text>
+<text x="594" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Стек · виртуальная память</text>
+<text x="594" y="244" font-family="DejaVu Sans" font-size="18" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">↑ большие адреса 1 ячейка = 8 байт</text>
+<text x="594" y="282" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FF8</text>
+<rect x="710" y="258" width="407" height="51" rx="5" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="721" y="282" font-family="DejaVu Sans" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">?   место под ra</text>
+<text x="594" y="336" font-family="DejaVu Sans Mono" font-size="19" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">0x0FF0</text>
+<rect x="710" y="312" width="407" height="51" rx="5" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="721" y="336" font-family="DejaVu Sans" font-size="19" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">?   место под s1</text>
+<path d="M1192 337.5 L1123 337.5" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<text x="1228" y="331" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">sp</text>
+<path d="M1167 250 L1167 307" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<text x="594" y="588" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#1D5A97" text-anchor="start" xml:space="preserve">sp = 0x0FF0</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">addi меняет только указатель. Память ещё не записана.</text>
+</svg>

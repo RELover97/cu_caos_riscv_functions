@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">04 / COUNT_DIGITS</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">Задача 1. Сначала алгоритм на C</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Пример файла: A7. Читаем один байт за вызов fgetc.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">21</text>
+<text x="52" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Цикл на C</text>
+<rect x="52" y="242" width="560" height="39" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="268" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">while ((ch = fgetc(fin)) != EOF)</text>
+<rect x="52" y="285" width="560" height="39" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="311" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">  if (ch &gt;= 48 &amp;&amp; ch &lt;= 57)</text>
+<rect x="52" y="328" width="560" height="39" rx="5" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="62" y="354" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">    ++count;</text>
+<text x="683" y="215" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Входной поток</text>
+<rect x="683" y="242" width="163" height="42" rx="5" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="764.5" y="272" font-family="DejaVu Sans Mono" font-size="27" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="862" y="242" width="163" height="42" rx="5" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="943.5" y="272" font-family="DejaVu Sans Mono" font-size="27" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="1041" y="242" width="163" height="42" rx="5" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1122.5" y="272" font-family="DejaVu Sans Mono" font-size="27" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">EOF</text>
+<path d="M764 289 L764 335" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="683" y="345" width="163" height="42" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="764.5" y="369" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">65</text>
+<path d="M943 289 L943 335" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="862" y="345" width="163" height="42" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="943.5" y="369" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">55</text>
+<path d="M1122 289 L1122 335" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="1041" y="345" width="163" height="42" rx="5" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1122.5" y="369" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">−1</text>
+<rect x="683" y="429" width="163" height="72" rx="9" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="764.5" y="457" font-family="DejaVu Sans" font-size="19" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">count = 0</text>
+<rect x="862" y="429" width="163" height="72" rx="9" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="943.5" y="457" font-family="DejaVu Sans" font-size="19" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">count = 1</text>
+<rect x="1041" y="429" width="163" height="72" rx="9" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1122.5" y="457" font-family="DejaVu Sans" font-size="19" font-weight="700" fill="#18293B" text-anchor="middle" xml:space="preserve">вывод 1</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">fgetc возвращает int: байт 0…255 или EOF (−1 в glibc).</text>
+</svg>

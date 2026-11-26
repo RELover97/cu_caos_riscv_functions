@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">01 / ИНСТРУМЕНТЫ</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">Как найти seed внутри файла?</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Реальный пример Clang: номера и смещения при сборке GCC могут отличаться.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">03c1</text>
+<rect x="52" y="190" width="535" height="155" rx="14" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="74" y="232" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">readelf -sW · символ</text>
+<text x="74" y="279" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">seed   Ndx=4   Value=0   Size=4</text>
+<rect x="693" y="190" width="535" height="155" rx="14" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="715" y="232" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">readelf -SW · секция</text>
+<text x="715" y="279" font-family="DejaVu Sans Mono" font-size="21" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">[4] .data    Off=0x70    Size=4</text>
+<path d="M319 351 L565 393" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M960 351 L700 393" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<text x="644.0" y="436" font-family="DejaVu Sans Mono" font-size="30" font-weight="400" fill="#1D5A97" text-anchor="middle" xml:space="preserve">0x70 + 0 = 0x70</text>
+<text x="52" y="498" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">Файл .o</text>
+<rect x="52" y="517" width="305" height="65" rx="6" fill="#EFF2F5" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="204.5" y="557" font-family="DejaVu Sans" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">предыдущие байты …</text>
+<rect x="370" y="517" width="105" height="65" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="422.5" y="557" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">13</text>
+<text x="422.5" y="604" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x70</text>
+<rect x="475" y="517" width="105" height="65" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="527.5" y="557" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="527.5" y="604" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x71</text>
+<rect x="580" y="517" width="105" height="65" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="632.5" y="557" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="632.5" y="604" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x72</text>
+<rect x="685" y="517" width="105" height="65" rx="0" fill="#DDEDFB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="737.5" y="557" font-family="DejaVu Sans Mono" font-size="25" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">00</text>
+<text x="737.5" y="604" font-family="DejaVu Sans Mono" font-size="16" font-weight="400" fill="#526477" text-anchor="middle" xml:space="preserve">0x73</text>
+<rect x="803" y="517" width="425" height="65" rx="6" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="1015.5" y="557" font-family="DejaVu Sans" font-size="21" font-weight="400" fill="#18293B" text-anchor="middle" xml:space="preserve">следующая секция .rodata</text>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">0x70 — смещение в файле. Виртуальный адрес назначается при компоновке.</text>
+</svg>

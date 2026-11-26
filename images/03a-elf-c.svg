@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10Z" fill="#1D5A97"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="0" y="0" width="12" height="720" rx="0" fill="#1D5A97" stroke="#1D5A97" stroke-width="1.5"/>
+<text x="52" y="42" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">01 / ИНСТРУМЕНТЫ</text>
+<text x="52" y="99" font-family="DejaVu Sans" font-size="39" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">От C-кода к секциям ELF</text>
+<text x="52" y="143" font-family="DejaVu Sans" font-size="24" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">Четыре сущности одной программы; цвет сохраняется на следующих схемах.</text>
+<rect x="52" y="675" width="1176" height="1" rx="0" fill="#D3DDE7" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="52" y="700" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#526477" text-anchor="start" xml:space="preserve">RISC-V / функции и стек вызовов</text>
+<text x="1227" y="700" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#1D5A97" text-anchor="end" xml:space="preserve">03a</text>
+<text x="52" y="217" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Исходник · elf_layout.c</text>
+<text x="740" y="217" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Объектный файл · секции</text>
+<rect x="52" y="240" width="615" height="58" rx="8" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="72" y="270" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">int seed = 19;</text>
+<path d="M680 269.0 L724 269.0" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="740" y="240" width="488" height="58" rx="8" fill="#DDEDFB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="760" y="276" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">.data</text>
+<text x="912" y="273" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">seed · 4 байта</text>
+<rect x="52" y="307" width="615" height="58" rx="8" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="72" y="337" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">const int bonus = 23;</text>
+<path d="M680 336.0 L724 336.0" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="740" y="307" width="488" height="58" rx="8" fill="#FFF0D2" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="760" y="343" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">.rodata</text>
+<text x="912" y="340" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">bonus · 4 байта</text>
+<rect x="52" y="374" width="615" height="58" rx="8" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="72" y="404" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">int result;</text>
+<path d="M680 403.0 L724 403.0" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="740" y="374" width="488" height="58" rx="8" fill="#DDF3E8" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="760" y="410" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">.bss</text>
+<text x="912" y="407" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">result · 4 байта</text>
+<rect x="52" y="441" width="615" height="132" rx="8" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="72" y="471" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">int main(void) {</text>
+<text x="72" y="501" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">  result = seed + bonus;</text>
+<text x="72" y="531" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">  return result;</text>
+<text x="72" y="561" font-family="DejaVu Sans Mono" font-size="22" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">}</text>
+<path d="M680 507.0 L724 507.0" stroke="#1D5A97" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="740" y="441" width="488" height="132" rx="8" fill="#E5E8FB" stroke="#D3DDE7" stroke-width="1.5"/>
+<text x="760" y="477" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#18293B" text-anchor="start" xml:space="preserve">.text</text>
+<text x="912" y="474" font-family="DejaVu Sans Mono" font-size="20" font-weight="400" fill="#18293B" text-anchor="start" xml:space="preserve">main · машинный код</text>
+<rect x="760" y="509" width="57" height="38" rx="3" fill="#484F96" stroke="#E5E8FB" stroke-width="1.5"/>
+<rect x="822" y="509" width="57" height="38" rx="3" fill="#484F96" stroke="#E5E8FB" stroke-width="1.5"/>
+<rect x="884" y="509" width="57" height="38" rx="3" fill="#484F96" stroke="#E5E8FB" stroke-width="1.5"/>
+<rect x="946" y="509" width="57" height="38" rx="3" fill="#484F96" stroke="#E5E8FB" stroke-width="1.5"/>
+<rect x="1008" y="509" width="57" height="38" rx="3" fill="#484F96" stroke="#E5E8FB" stroke-width="1.5"/>
+<rect x="1070" y="509" width="57" height="38" rx="3" fill="#484F96" stroke="#E5E8FB" stroke-width="1.5"/>
+<rect x="1132" y="509" width="57" height="38" rx="3" fill="#484F96" stroke="#E5E8FB" stroke-width="1.5"/>
+<rect x="52" y="605" width="1176" height="54" rx="10" fill="#EDF4FC" stroke="#EDF4FC" stroke-width="1.5"/>
+<text x="72" y="639" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#1D5A97" text-anchor="start" xml:space="preserve">Это секции файла .o, а не адреса объектов в работающем процессе.</text>
+</svg>
